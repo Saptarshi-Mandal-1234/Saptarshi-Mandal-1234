@@ -287,10 +287,14 @@ ESP32 · Arduino · BLE · Web Bluetooth · JavaScript
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Saptarshi-Mandal-1234&theme=tokyo-night&hide_border=true"
+    src="./profile-3d-contrib/profile-night-green.svg"
     width="100%"
-    alt="GitHub contribution activity"
+    alt="GitHub Contribution Activity"
   />
+</p>
+
+<p align="center">
+  <sub>Automatically updated every day using GitHub Actions.</sub>
 </p>
 
 ---
