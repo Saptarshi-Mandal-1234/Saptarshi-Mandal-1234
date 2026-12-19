@@ -100,15 +100,15 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 <tr>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/Saptarshi-Mandal-1234/Civic-Reporter">Civic-Reporter</a></h3>
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/MEDIASSIST-CHATBOT">MEDIASSIST-CHATBOT</a></h3>
 
-<p>Repo for Civic Reporter </p>
+<p>No description provided.</p>
 
-<p><strong>Language:</strong> Not specified<br>
+<p><strong>Language:</strong> JavaScript<br>
 <strong>Topics:</strong> Not specified<br>
-<strong>Last updated:</strong> Dec 17, 2026</p>
+<strong>Last updated:</strong> Dec 19, 2026</p>
 
-<p><a href="https://github.com/Saptarshi-Mandal-1234/Civic-Reporter">Source Code ↗</a></p>
+<p><a href="https://github.com/Saptarshi-Mandal-1234/MEDIASSIST-CHATBOT">Source Code ↗</a></p>
 
 </td>
 <td width="50%" valign="top">
@@ -200,22 +200,6 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 </td>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/Saptarshi-Mandal-1234/MEDIASSIST-CHATBOT">MEDIASSIST-CHATBOT</a></h3>
-
-<p>No description provided.</p>
-
-<p><strong>Language:</strong> JavaScript<br>
-<strong>Topics:</strong> Not specified<br>
-<strong>Last updated:</strong> Sep 29, 2026</p>
-
-<p><a href="https://github.com/Saptarshi-Mandal-1234/MEDIASSIST-CHATBOT">Source Code ↗</a></p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
 <h3><a href="https://github.com/Saptarshi-Mandal-1234/HR-ATTRITION-ANALYSIS">HR-ATTRITION-ANALYSIS</a></h3>
 
 <p> End-to-end HR Attrition Analysis — Python, Power BI, Logistic Regression, Survival Analysis</p>
@@ -227,6 +211,9 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 <p><a href="https://github.com/Saptarshi-Mandal-1234/HR-ATTRITION-ANALYSIS">Source Code ↗</a></p>
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/Saptarshi-Mandal-1234/CUSTOMER-CHURN-ANALYSIS">CUSTOMER-CHURN-ANALYSIS</a></h3>
@@ -240,9 +227,6 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 <p><a href="https://github.com/Saptarshi-Mandal-1234/CUSTOMER-CHURN-ANALYSIS">Source Code ↗</a></p>
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/Saptarshi-Mandal-1234/AI-PROCUREMENT-COST-SAVINGS-ADVISOR">AI-PROCUREMENT-COST-SAVINGS-ADVISOR</a></h3>
@@ -256,6 +240,9 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 <p><a href="https://github.com/Saptarshi-Mandal-1234/AI-PROCUREMENT-COST-SAVINGS-ADVISOR">Source Code ↗</a></p>
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/Saptarshi-Mandal-1234/AI-HR-2">AI-HR-2</a></h3>
@@ -269,9 +256,6 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 <p><a href="https://github.com/Saptarshi-Mandal-1234/AI-HR-2">Source Code ↗</a></p>
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/Saptarshi-Mandal-1234/AI-HR">AI-HR</a></h3>
@@ -285,6 +269,9 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 <p><a href="https://github.com/Saptarshi-Mandal-1234/AI-HR">Source Code ↗</a></p>
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/Saptarshi-Mandal-1234/MARKETPULSE-AI">MARKETPULSE-AI</a></h3>
@@ -298,9 +285,6 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 <p><a href="https://github.com/Saptarshi-Mandal-1234/MARKETPULSE-AI">Source Code ↗</a></p>
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/Saptarshi-Mandal-1234/WIPRO-capstone-project-12023002022009-Saptarshi_Mandal">WIPRO-capstone-project-12023002022009-Saptarshi_Mandal</a></h3>
@@ -314,6 +298,9 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 <p><a href="https://github.com/Saptarshi-Mandal-1234/WIPRO-capstone-project-12023002022009-Saptarshi_Mandal">Source Code ↗</a></p>
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/Saptarshi-Mandal-1234/WIPRO_COE_CLASS">WIPRO_COE_CLASS</a></h3>
@@ -327,9 +314,6 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 <p><a href="https://github.com/Saptarshi-Mandal-1234/WIPRO_COE_CLASS">Source Code ↗</a></p>
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/Saptarshi-Mandal-1234/metamask-auth">metamask-auth</a></h3>
@@ -343,6 +327,9 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 <p><a href="https://github.com/Saptarshi-Mandal-1234/metamask-auth">Source Code ↗</a></p>
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/Saptarshi-Mandal-1234/MediVault-Frontend">MediVault-Frontend</a></h3>
@@ -356,9 +343,6 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 <p><a href="https://github.com/Saptarshi-Mandal-1234/MediVault-Frontend">Source Code ↗</a></p>
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/Saptarshi-Mandal-1234/MediVault-Backend">MediVault-Backend</a></h3>
@@ -372,7 +356,6 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 <p><a href="https://github.com/Saptarshi-Mandal-1234/MediVault-Backend">Source Code ↗</a></p>
 
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 <!-- PROJECTS:END -->
