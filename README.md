@@ -92,9 +92,95 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 
 
 <!-- AUTO-PROJECTS:START -->
+
 ## 🚀 Projects
 
-This section is automatically generated from my public GitHub repositories.
+<sub>Automatically synced from [Saptarshi-Mandal-1234's GitHub](https://github.com/Saptarshi-Mandal-1234). Last checked: 2026-12-19 05:42 UTC.</sub>
+
+### [SPOTLAND](https://github.com/Saptarshi-Mandal-1234/SPOTLAND)
+
+India-first travel PWA: nearby places, routes, weather, events, trips and moderated reviews. Live on Cloudflare Pages.
+
+`TypeScript`
+
+### [Profile_overview](https://github.com/Saptarshi-Mandal-1234/Profile_overview)
+
+Data analyst portfolio and GitHub profile README
+
+`HTML`
+
+### [RETAIN-IQ](https://github.com/Saptarshi-Mandal-1234/RETAIN-IQ)
+
+RetainIQ - E-commerce CRM decision dashboard. Turns Olist data into revenue and retention actions.
+
+`Python`
+
+### [AI-HR-2](https://github.com/Saptarshi-Mandal-1234/AI-HR-2)
+
+Source code and project files.
+
+`JavaScript`
+
+### [MEDIASSIST-CHATBOT](https://github.com/Saptarshi-Mandal-1234/MEDIASSIST-CHATBOT)
+
+Source code and project files.
+
+`JavaScript`
+
+### [AI-HR](https://github.com/Saptarshi-Mandal-1234/AI-HR)
+
+Source code and project files.
+
+`JavaScript`
+
+### [WIPRO_COE_CLASS](https://github.com/Saptarshi-Mandal-1234/WIPRO_COE_CLASS)
+
+Source code and project files.
+
+`HTML`
+
+### [WIPRO-capstone-project-12023002022009-Saptarshi_Mandal](https://github.com/Saptarshi-Mandal-1234/WIPRO-capstone-project-12023002022009-Saptarshi_Mandal)
+
+Source code and project files.
+
+`Python`
+
+### [AI-PROCUREMENT-COST-SAVINGS-ADVISOR](https://github.com/Saptarshi-Mandal-1234/AI-PROCUREMENT-COST-SAVINGS-ADVISOR)
+
+Source code and project files.
+
+`Python`
+
+### [MARKETPULSE-AI](https://github.com/Saptarshi-Mandal-1234/MARKETPULSE-AI)
+
+Source code and project files.
+
+`Python`
+
+### [AUTOMATED-IRRIGATION-SYSTEM](https://github.com/Saptarshi-Mandal-1234/AUTOMATED-IRRIGATION-SYSTEM)
+
+Built a sensor-driven data pipeline monitoring real-time soil moisture to automate water distribution, reducing manual intervention by 40%
+
+`HTML`
+
+### [CUSTOMER-CHURN-ANALYSIS](https://github.com/Saptarshi-Mandal-1234/CUSTOMER-CHURN-ANALYSIS)
+
+Analyzed the Telco customer dataset (~7,043 rows) in MySQL Workbench and built a Power BI dashboard with a prescriptive recommendation engine for targeted retention actions.
+
+`Python`
+
+### [LOAN-DEFAULT-CREDIT-RISK-ANALYSIS](https://github.com/Saptarshi-Mandal-1234/LOAN-DEFAULT-CREDIT-RISK-ANALYSIS)
+
+End-to-end credit risk analytics project — data quality, EDA, ML modeling (ROC-AUC 0.876), SHAP explainability, risk scoring, automated loan decisioning, and an interactive Tableau dashboard.
+
+`Python`
+
+### [HR-ATTRITION-ANALYSIS](https://github.com/Saptarshi-Mandal-1234/HR-ATTRITION-ANALYSIS)
+
+End-to-end HR Attrition Analysis — Python, Power BI, Logistic Regression, Survival Analysis
+
+`Python`
+
 <!-- AUTO-PROJECTS:END -->
 
 
