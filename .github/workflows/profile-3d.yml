@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-3d-contrib
+  group: profile-content-updates
   cancel-in-progress: false
 
 jobs:

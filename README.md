@@ -91,98 +91,293 @@ I enjoy taking an idea from problem definition to implementation, learning throu
 ---
 
 
-<!-- AUTO-PROJECTS:START -->
-
 ## 🚀 Projects
 
-<sub>Automatically synced from [Saptarshi-Mandal-1234's GitHub](https://github.com/Saptarshi-Mandal-1234). Last checked: 2026-12-19 05:42 UTC.</sub>
+<p><sub>All public repositories, automatically updated from GitHub.</sub></p>
 
-### [SPOTLAND](https://github.com/Saptarshi-Mandal-1234/SPOTLAND)
+<!-- PROJECTS:START -->
+<table>
+<tr>
+<td width="50%" valign="top">
 
-India-first travel PWA: nearby places, routes, weather, events, trips and moderated reviews. Live on Cloudflare Pages.
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/Civic-Reporter">Civic-Reporter</a></h3>
 
-`TypeScript`
+<p>Repo for Civic Reporter </p>
 
-### [Profile_overview](https://github.com/Saptarshi-Mandal-1234/Profile_overview)
+<p><strong>Language:</strong> Not specified<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Dec 17, 2026</p>
 
-Data analyst portfolio and GitHub profile README
+<p><a href="https://github.com/Saptarshi-Mandal-1234/Civic-Reporter">Source Code ↗</a></p>
 
-`HTML`
+</td>
+<td width="50%" valign="top">
 
-### [RETAIN-IQ](https://github.com/Saptarshi-Mandal-1234/RETAIN-IQ)
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/CUSTOMER-CHURN-ANALYSIS_Live">CUSTOMER-CHURN-ANALYSIS_Live</a></h3>
 
-RetainIQ - E-commerce CRM decision dashboard. Turns Olist data into revenue and retention actions.
+<p>Repo Containing the Customer Churn Analysis </p>
 
-`Python`
+<p><strong>Language:</strong> Not specified<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Dec 17, 2026</p>
 
-### [AI-HR-2](https://github.com/Saptarshi-Mandal-1234/AI-HR-2)
+<p><a href="https://github.com/Saptarshi-Mandal-1234/CUSTOMER-CHURN-ANALYSIS_Live">Source Code ↗</a></p>
 
-Source code and project files.
+</td>
+</tr>
 
-`JavaScript`
+<tr>
+<td width="50%" valign="top">
 
-### [MEDIASSIST-CHATBOT](https://github.com/Saptarshi-Mandal-1234/MEDIASSIST-CHATBOT)
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/Profile_overview">Profile_overview</a></h3>
 
-Source code and project files.
+<p>Data analyst portfolio and GitHub profile README</p>
 
-`JavaScript`
+<p><strong>Language:</strong> HTML<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Oct 06, 2026</p>
 
-### [AI-HR](https://github.com/Saptarshi-Mandal-1234/AI-HR)
+<p><a href="https://github.com/Saptarshi-Mandal-1234/Profile_overview">Source Code ↗</a></p>
 
-Source code and project files.
+</td>
+<td width="50%" valign="top">
 
-`JavaScript`
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/RETAIN-IQ">RETAIN-IQ</a></h3>
 
-### [WIPRO_COE_CLASS](https://github.com/Saptarshi-Mandal-1234/WIPRO_COE_CLASS)
+<p>RetainIQ - E-commerce CRM decision dashboard. Turns Olist data into revenue and retention actions.</p>
 
-Source code and project files.
+<p><strong>Language:</strong> Python<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Oct 03, 2026</p>
 
-`HTML`
+<p><a href="https://github.com/Saptarshi-Mandal-1234/RETAIN-IQ">Source Code ↗</a></p>
 
-### [WIPRO-capstone-project-12023002022009-Saptarshi_Mandal](https://github.com/Saptarshi-Mandal-1234/WIPRO-capstone-project-12023002022009-Saptarshi_Mandal)
+</td>
+</tr>
 
-Source code and project files.
+<tr>
+<td width="50%" valign="top">
 
-`Python`
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/SPOTLAND">SPOTLAND</a></h3>
 
-### [AI-PROCUREMENT-COST-SAVINGS-ADVISOR](https://github.com/Saptarshi-Mandal-1234/AI-PROCUREMENT-COST-SAVINGS-ADVISOR)
+<p>India-first travel PWA: nearby places, routes, weather, events, trips and moderated reviews. Live on Cloudflare Pages.</p>
 
-Source code and project files.
+<p><strong>Language:</strong> TypeScript<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Oct 02, 2026</p>
 
-`Python`
+<p><a href="https://github.com/Saptarshi-Mandal-1234/SPOTLAND">Source Code ↗</a></p>
 
-### [MARKETPULSE-AI](https://github.com/Saptarshi-Mandal-1234/MARKETPULSE-AI)
+</td>
+<td width="50%" valign="top">
 
-Source code and project files.
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/LOAN-DEFAULT-CREDIT-RISK-ANALYSIS">LOAN-DEFAULT-CREDIT-RISK-ANALYSIS</a></h3>
 
-`Python`
+<p>End-to-end credit risk analytics project — data quality, EDA, ML modeling (ROC-AUC 0.876), SHAP explainability, risk scoring, automated loan decisioning, and an interactive Tableau dashboard.</p>
 
-### [AUTOMATED-IRRIGATION-SYSTEM](https://github.com/Saptarshi-Mandal-1234/AUTOMATED-IRRIGATION-SYSTEM)
+<p><strong>Language:</strong> Python<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Sep 29, 2026</p>
 
-Built a sensor-driven data pipeline monitoring real-time soil moisture to automate water distribution, reducing manual intervention by 40%
+<p><a href="https://github.com/Saptarshi-Mandal-1234/LOAN-DEFAULT-CREDIT-RISK-ANALYSIS">Source Code ↗</a></p>
 
-`HTML`
+</td>
+</tr>
 
-### [CUSTOMER-CHURN-ANALYSIS](https://github.com/Saptarshi-Mandal-1234/CUSTOMER-CHURN-ANALYSIS)
+<tr>
+<td width="50%" valign="top">
 
-Analyzed the Telco customer dataset (~7,043 rows) in MySQL Workbench and built a Power BI dashboard with a prescriptive recommendation engine for targeted retention actions.
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/AUTOMATED-IRRIGATION-SYSTEM">AUTOMATED-IRRIGATION-SYSTEM</a></h3>
 
-`Python`
+<p>Built a sensor-driven data pipeline monitoring real-time soil moisture to automate water distribution, reducing manual intervention by 40%</p>
 
-### [LOAN-DEFAULT-CREDIT-RISK-ANALYSIS](https://github.com/Saptarshi-Mandal-1234/LOAN-DEFAULT-CREDIT-RISK-ANALYSIS)
+<p><strong>Language:</strong> HTML<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Sep 29, 2026</p>
 
-End-to-end credit risk analytics project — data quality, EDA, ML modeling (ROC-AUC 0.876), SHAP explainability, risk scoring, automated loan decisioning, and an interactive Tableau dashboard.
+<p><a href="https://github.com/Saptarshi-Mandal-1234/AUTOMATED-IRRIGATION-SYSTEM">Source Code ↗</a></p>
 
-`Python`
+</td>
+<td width="50%" valign="top">
 
-### [HR-ATTRITION-ANALYSIS](https://github.com/Saptarshi-Mandal-1234/HR-ATTRITION-ANALYSIS)
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/MEDIASSIST-CHATBOT">MEDIASSIST-CHATBOT</a></h3>
 
-End-to-end HR Attrition Analysis — Python, Power BI, Logistic Regression, Survival Analysis
+<p>No description provided.</p>
 
-`Python`
+<p><strong>Language:</strong> JavaScript<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Sep 29, 2026</p>
 
-<!-- AUTO-PROJECTS:END -->
+<p><a href="https://github.com/Saptarshi-Mandal-1234/MEDIASSIST-CHATBOT">Source Code ↗</a></p>
 
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/HR-ATTRITION-ANALYSIS">HR-ATTRITION-ANALYSIS</a></h3>
+
+<p> End-to-end HR Attrition Analysis — Python, Power BI, Logistic Regression, Survival Analysis</p>
+
+<p><strong>Language:</strong> Python<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Sep 29, 2026</p>
+
+<p><a href="https://github.com/Saptarshi-Mandal-1234/HR-ATTRITION-ANALYSIS">Source Code ↗</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/CUSTOMER-CHURN-ANALYSIS">CUSTOMER-CHURN-ANALYSIS</a></h3>
+
+<p>Analyzed the Telco customer dataset (~7,043 rows) in MySQL Workbench and built a Power BI dashboard with a prescriptive recommendation engine for targeted retention actions. </p>
+
+<p><strong>Language:</strong> Python<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Sep 29, 2026</p>
+
+<p><a href="https://github.com/Saptarshi-Mandal-1234/CUSTOMER-CHURN-ANALYSIS">Source Code ↗</a></p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/AI-PROCUREMENT-COST-SAVINGS-ADVISOR">AI-PROCUREMENT-COST-SAVINGS-ADVISOR</a></h3>
+
+<p>No description provided.</p>
+
+<p><strong>Language:</strong> Python<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Sep 29, 2026</p>
+
+<p><a href="https://github.com/Saptarshi-Mandal-1234/AI-PROCUREMENT-COST-SAVINGS-ADVISOR">Source Code ↗</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/AI-HR-2">AI-HR-2</a></h3>
+
+<p>No description provided.</p>
+
+<p><strong>Language:</strong> JavaScript<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Sep 29, 2026</p>
+
+<p><a href="https://github.com/Saptarshi-Mandal-1234/AI-HR-2">Source Code ↗</a></p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/AI-HR">AI-HR</a></h3>
+
+<p>No description provided.</p>
+
+<p><strong>Language:</strong> JavaScript<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Sep 29, 2026</p>
+
+<p><a href="https://github.com/Saptarshi-Mandal-1234/AI-HR">Source Code ↗</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/MARKETPULSE-AI">MARKETPULSE-AI</a></h3>
+
+<p>No description provided.</p>
+
+<p><strong>Language:</strong> Python<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Sep 29, 2026</p>
+
+<p><a href="https://github.com/Saptarshi-Mandal-1234/MARKETPULSE-AI">Source Code ↗</a></p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/WIPRO-capstone-project-12023002022009-Saptarshi_Mandal">WIPRO-capstone-project-12023002022009-Saptarshi_Mandal</a></h3>
+
+<p>No description provided.</p>
+
+<p><strong>Language:</strong> Python<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Sep 29, 2026</p>
+
+<p><a href="https://github.com/Saptarshi-Mandal-1234/WIPRO-capstone-project-12023002022009-Saptarshi_Mandal">Source Code ↗</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/WIPRO_COE_CLASS">WIPRO_COE_CLASS</a></h3>
+
+<p>No description provided.</p>
+
+<p><strong>Language:</strong> HTML<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Sep 26, 2026</p>
+
+<p><a href="https://github.com/Saptarshi-Mandal-1234/WIPRO_COE_CLASS">Source Code ↗</a></p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/metamask-auth">metamask-auth</a></h3>
+
+<p>No description provided.</p>
+
+<p><strong>Language:</strong> Not specified<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Sep 21, 2026</p>
+
+<p><a href="https://github.com/Saptarshi-Mandal-1234/metamask-auth">Source Code ↗</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/MediVault-Frontend">MediVault-Frontend</a></h3>
+
+<p>No description provided.</p>
+
+<p><strong>Language:</strong> Not specified<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Sep 21, 2026</p>
+
+<p><a href="https://github.com/Saptarshi-Mandal-1234/MediVault-Frontend">Source Code ↗</a></p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saptarshi-Mandal-1234/MediVault-Backend">MediVault-Backend</a></h3>
+
+<p>No description provided.</p>
+
+<p><strong>Language:</strong> Not specified<br>
+<strong>Topics:</strong> Not specified<br>
+<strong>Last updated:</strong> Sep 21, 2026</p>
+
+<p><a href="https://github.com/Saptarshi-Mandal-1234/MediVault-Backend">Source Code ↗</a></p>
+
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
+<!-- PROJECTS:END -->
+
+---
 
 ## 📊 GitHub Analytics
 
